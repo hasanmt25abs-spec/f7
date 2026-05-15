@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #0b1120;
+            color: #f8fafc;
+            margin: 0;
+            line-height: 1.6;
+        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 60px 20px; }
+        
+        /* Hero Section */
+        .hero { text-align: center; margin-bottom: 60px; }
+        .badge {
+            display: inline-block;
+            background: rgba(34, 197, 94, 0.1);
+            color: #4ade80;
+            border: 1px solid #22c55e;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+        h1 { font-size: 3.8rem; font-weight: 900; line-height: 1.2; margin-bottom: 20px; }
+        h1 span { background: linear-gradient(to right, #deff9a, #4ade80); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { font-size: 1.4rem; color: #94a3b8; max-width: 800px; margin: 0 auto 40px auto; }
+        
+        /* Video Section */
+        .video-box {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #1e293b;
+            border: 2px dashed #475569;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: #94a3b8;
+            margin-bottom: 50px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        /* Buttons */
+        .btn-group { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 60px; }
+        .btn {
+            padding: 18px 45px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .btn-primary { background: #deff9a; color: #0f172a; box-shadow: 0 0 20px rgba(222, 255, 154, 0.3); }
+        .btn-primary:hover { background: #c5e67a; transform: translateY(-3px); }
+        .btn-secondary { border: 2px solid #deff9a; color: #deff9a; }
+        .btn-secondary:hover { background: rgba(222, 255, 154, 0.1); }
+
+        /* Features Grid */
+        .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 40px; color: #fff; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-bottom: 60px; }
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+        .card:hover { border-color: #deff9a; transform: translateY(-5px); }
+        .card-icon { font-size: 3rem; margin-bottom: 15px; }
+        .card h3 { font-size: 1.5rem; color: #deff9a; margin-bottom: 15px; }
+        .card p { color: #cbd5e1; font-size: 1.1rem; }
+
+        /* 0 Risk Section */
+        .risk-free {
+            background: linear-gradient(135deg, #166534 0%, #064e3b 100%);
+            padding: 50px;
+            border-radius: 20px;
+            text-align: center;
+            margin-bottom: 60px;
+            border: 2px solid #22c55e;
+        }
+        .risk-free h2 { font-size: 2.8rem; color: #fff; margin-bottom: 20px; }
+        .risk-free p { font-size: 1.3rem; color: #dcfce7; max-width: 800px; margin: 0 auto; }
+
+        /* Testimonials */
+        .testimonials { background: #0f172a; padding: 40px; border-radius: 20px; border-right: 5px solid #deff9a; }
+        .quote { font-style: italic; font-size: 1.6rem; color: #f1f5f9; margin-bottom: 20px; }
+        .author { color: #deff9a; font-weight: bold; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <div class="hero">
+        <div class="badge">🛡️ ضمان 0% مخاطرة على جميع خدماتنا</div>
+        <h1>حول شركتك إلى آلة مبيعات تعمل ذاتياً مع <span>أتمتة الذكاء الاصطناعي</span></h1>
+        <p>نحن نبني أنظمة ذكية للشركات في الخليج للرد على العملاء، جدولة المواعيد، وزيادة المبيعات 24/7 دون أي تدخل بشري. نتائج حقيقية أو لا تدفع شيئاً!</p>
+    </div>
+
+    <div class="video-box">
+        ▶ ضع فيديو الشرح هنا (مكان مخصص للفيديو)
+    </div>
+
+    <div class="btn-group">
+        <a href="#" class="btn btn-primary">🚀 احجز استشارة مجانية الآن</a>
+        <a href="#" class="btn btn-secondary">💬 تواصل معنا عبر واتساب</a>
+    </div>
+
+    <h2 class="section-title">كيف نطور عملك بالذكاء الاصطناعي؟</h2>
+    <div class="grid">
+        <div class="card">
+            <div class="card-icon">🤖</div>
+            <h3>روبوتات محادثة لا تنام</h3>
+            <p>هل تفقد العملاء بسبب التأخير في الرد؟ أنظمتنا ترد على استفسارات عملائك في ثوانٍ، على مدار الساعة وطوال أيام الأسبوع، وباحترافية تامة.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">📈</div>
+            <h3>أتمتة المبيعات بالكامل</h3>
+            <p>نصمم مسارات بيعية ذكية تلتقط بيانات العملاء المحتملين وتقوم بمتابعتهم تلقائياً حتى إتمام عملية الشراء، مما يضاعف معدلات التحويل.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">💎</div>
+            <h3>تحليلات وتقارير دقيقة</h3>
+            <p>نربط بياناتك بلوحات تحكم ذكية لتعرف بالضبط من أين تأتي أرباحك. وداعاً للتخمين، مرحباً بالقرارات المبنية على البيانات الدقيقة.</p>
+        </div>
+    </div>
+
+    <div class="risk-free">
+        <h2>🛡️ التزامنا: 0% مخاطرة، 100% نتائج</h2>
+        <p>نحن لا نبيع لك مجرد برمجيات، بل نبيع لك نتائج ملموسة. إذا لم تساهم أنظمة الذكاء الاصطناعي الخاصة بنا في توفير وقتك وزيادة كفاءة عملك خلال أول 30 يوماً، فإننا نضمن لك استرجاع استثمارك بالكامل. أنت لا تخاطر بشيء، الخطر الوحيد هو أن يتفوق عليك منافسوك!</p>
+    </div>
+
+    <div class="testimonials">
+        <p class="quote">"قبل التعامل مع الفريق، كنا نعاني من الفوضى في الرد على مئات الرسائل يومياً. الآن، الذكاء الاصطناعي يقوم بجدولة المواعيد وتأكيدها تلقائياً. المبيعات زادت بنسبة 40% والتكاليف التشغيلية انخفضت بشكل ملحوظ!"</p>
+        <p class="author">— مدير تنفيذي لشركة عقارية في الرياض</p>
+    </div>
+
+</div>
+
+</body>
+</html>
